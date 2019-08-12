@@ -13,4 +13,4 @@ nginx: configuration file /etc/nginx/nginx.conf test is successful
 NGINX Configured!
 
 ```
-[Next Step: 2. Database Setup](https://github.com/zartinad/fulldeployment/wiki/database-setup)
+[Next Step: 3. Database Setup](https://github.com/MarkdaleMGMT/fulldeployment/wiki/database-setup)
