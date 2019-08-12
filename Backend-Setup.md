@@ -31,9 +31,9 @@ sh setupBackendServer.sh transaction-methods
 ```
 Note, when you first run this command, you may see an error sign from the terminal. There is nothing to be concerned as the script was attempting to delete the servers if they existed.
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/backenderror.png "Backend Error")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/backenderror.png "Backend Error")
 
 What you should be looking for is the load_config and server up on pm2 at the end of the terminal screen
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/backendlive.png "Backend Running")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/backendlive.png "Backend Running")
 
-[Next Step: 4. FrontendServer Setup](https://github.com/zartinad/fulldeployment/wiki/frontendserver-setup)
+[Next Step: 4. FrontendServer Setup](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendserver-setup)
