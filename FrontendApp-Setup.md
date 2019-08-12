@@ -25,4 +25,4 @@ Your terminal should look like this at the end:
 Website up at [ip-address]
 ```
 
-Next Step: [Unit Tests](https://github.com/Zartinad/FullDeployment/wiki/Unit-Tests)
+Next Step: [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/Unit-Tests)
