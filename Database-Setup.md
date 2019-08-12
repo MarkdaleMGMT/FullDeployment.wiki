@@ -30,14 +30,14 @@ sh installphpMyAdmin.sh
 ```
 When you reach this screen, press **TAB** and **ENTER** (we don't want apache or lightppd selected!).
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminskip.png "Skip Apache")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminskip.png "Skip Apache")
 When you reach the screen below, choose yes by clicking **ENTER**
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminyes.png "YES")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminyes.png "YES")
 
 Enter a password for PHPMyAdmin account. This does not have to be the same as the mysql credentials you set before. PHPMyAdmin will use this password when you want to use the PHPMyAdmin account to view the database.
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminpass.png "Password")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminpass.png "Password")
 
 Your terminal should have this at the end:
 ```
@@ -45,11 +45,11 @@ phpMyAdmin available at: [ipAddress]/phpmyadmin
 ```
 When you enter phpmyadmin through your browser, enter the username (i.e **app**) and password created in the MySQL setup
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadmin.png "phpmyadmin.png")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/phpmyadmin.png "phpmyadmin.png")
 
 When you have successfully logged in, notice that the "live" database has been created for you.
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminlive.png "live database")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminlive.png "live database")
 
 
-[Next Step: 3. Backend Setup](https://github.com/zartinad/fulldeployment/wiki/Backend-setup)
+[Next Step: 4. Backend Setup](https://github.com/MarkdaleMGMT/fulldeployment/wiki/Backend-setup)
