@@ -3,7 +3,7 @@ The following scripts will set up your server to be ready for development and de
 #### 1. First, let's clone the repository and cd into it
 
 ```
-git clone https://github.com/Zartinad/FullDeployment.git
+git clone https://github.com/MarkdaleMGMT/FullDeployment.git
 cd FullDeployment
 ```
 
@@ -50,9 +50,7 @@ You can now access your default nginx website here
 
 If you access this address, you should see the default NGINX website
 
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/installDependanciesNGINX.png "Defualt NGINX PAGE")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/installDependanciesNGINX.png "Defualt NGINX PAGE")
 
 
-
-
-[Next Step: 1.NGINX Setup](https://github.com/zartinad/fulldeployment/wiki/nginx-setup)
+[Next Step: 2.NGINX Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/nginx-setup)
