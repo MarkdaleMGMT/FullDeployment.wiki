@@ -11,4 +11,4 @@ Follow the steps below:
 7. [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/unit-tests)
 
 ---
-7. [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
+8. [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
