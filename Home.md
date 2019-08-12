@@ -11,4 +11,5 @@ Follow the steps below:
 7. [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/unit-tests)
 
 ---
-8. [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
+* [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
+* [Cloning New Repo](https://github.com/MarkdaleMGMT/FullDeployment/wiki/cloning-new-repo)
