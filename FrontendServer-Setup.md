@@ -20,10 +20,10 @@ The table is in the order the credential asked from the script.
 </details>
 
 Like the backend server setup, there may be an error sign at the beginning but there is nothing to worry as the script is attempting to delete the old frontend server if it existed
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/frontenderror.png "Frontend Running")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/frontenderror.png "Frontend Running")
 
 
 Your terminal should show 3 applications running on pm2
-![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/frontendlive.png "Frontend Running")
+![alt text](https://github.com/MarkdaleMGMT/FullDeployment/blob/master/Tutorial_Pictures/frontendlive.png "Frontend Running")
 
-[Next Step: 5. FrontendApp Setup](https://github.com/zartinad/fulldeployment/wiki/frontendapp-setup)
+[Next Step: 6. FrontendApp Setup](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendapp-setup)
