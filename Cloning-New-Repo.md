@@ -1,9 +1,9 @@
-Lets make sure we're in the right folder
+Navigate to the correct folder
 ```
 cd ~/FullDeployment
 ```
 
-To clone a new repo run. Make sure [repo-link] has the .git at the end
+To clone a new repo run, make sure [repo-link] has .git at the end
 
 ```
 sh cloneNewRepo.sh [repo-link] [branch]
@@ -11,7 +11,7 @@ sh cloneNewRepo.sh [repo-link] [branch]
 
 ---
 
-Make sure you run the setup script for frontendapp again:
+To load the changes, run the setup script for frontendapp again
 
 ```
 sh setupFrontendApp.sh frontend-app
