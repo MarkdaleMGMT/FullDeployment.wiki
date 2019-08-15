@@ -9,7 +9,7 @@ sh changeBranch.sh [repo-name] [repo-branch]
 ```
 
 ---
-For example, if you want to change the the frontend-app repo branch to feature_transactionHistory:
+For example, if you want to change the the frontend-app repo branch to develop:
 
 ```
 sh changeBranch.sh frontend-app develop
