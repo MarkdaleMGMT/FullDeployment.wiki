@@ -1,4 +1,9 @@
-When you want to switch branch, run the following script.
+Navigate to the correct folder
+```
+cd ~/FullDeployment
+```
+
+To switch branches, run the following script.
 ```
 sh changeBranch.sh [repo-name] [repo-branch]
 ```
