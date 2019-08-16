@@ -8,15 +8,17 @@ To switch branches, run the following script.
 sh changeBranch.sh [repo-name] [repo-branch]
 ```
 
----
 For example, if you want to change the the frontend-app repo branch to develop:
 
 ```
 sh changeBranch.sh frontend-app develop
 ```
+-----
 
-Run the following script to restart the app. [Reference](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendapp-setup)
+When you change branches or clone a new repo, you need to register the changes on the server by executing the appropriate setup scripts again.
 
-```
-sh setupFrontendApp.sh frontend-app
-```
+If you changed the branch on the frontend-app repo, repeat the steps found on the setup page for [frontend-app](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendapp-setup).
+
+If you changed the branch on the frontend-server repo, repeat the steps found on the setup page for [frontend-server](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendserver-setup).
+
+If you changed the branch on the backend-server repo, repeat the steps found on the setup page for [backend-server](https://github.com/MarkdaleMGMT/FullDeployment/wiki/backend-setup).
