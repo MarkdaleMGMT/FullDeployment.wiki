@@ -13,6 +13,17 @@ For example, if you want to change the the frontend-app repo branch to develop:
 ```
 sh changeBranch.sh frontend-app develop
 ```
+
+Your terminal should look like this at the end:
+
+```
+root@[ip-address]:~/FullDeployment# sh changeBranch.sh [repo] [branch]
+No local changes to save
+Switched to branch '[branch]'
+Your branch is up to date with 'origin/[branch]'.
+Already up to date.
+
+```
 -----
 
 When you change branches or clone a new repo, you need to register the changes on the server by executing the appropriate setup scripts again.
