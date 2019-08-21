@@ -7,11 +7,12 @@ git clone https://github.com/MarkdaleMGMT/FullDeployment.git
 cd FullDeployment
 ```
 
-#### 2. We'll now allocate more ram for the server by extending the RAM to the hard disk. Your server is expected to shutdown after you type the command
+#### 2. We'll now allocate more ram for the server by extending the RAM to the hard disk. Your server is expected to shutdown after you type the command and you will be logged out.
 
 ```
 sh swapFile.sh
 ```
+Log back in to your server.
 
 #### 3. SSH back into the server and cd back into FullDeployment
 
