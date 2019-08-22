@@ -12,11 +12,12 @@ The table is in the order the credential asked from the script.
 
 \# | Credential | Notes |
 --- | --- | ---
-1   |host| Type Yes or Y to use default ip address or type No or N to use a manual one
-1.1 |http| Type No
-2   |user| Type the user you set up in mysql setup. We recommended **app**
-3   |password | Type the password for the user above
-4   |database| Type **live**
+1   |DB_USER| Your mysql user. We specified **app**
+1.1 |IP Address| Type Yes to use your servers ip address
+2   |DB_PASS| Password for the DB_USER
+3   |DB_DATABASE | Type **live**
+4   |GMAIL| The email used for sign up verification, etc
+5   |GMAIL_PASS| Password for email above
 </details>
 
 Like the backend server setup, there may be an error sign at the beginning but there is nothing to worry as the script is attempting to delete the old frontend server if it existed
