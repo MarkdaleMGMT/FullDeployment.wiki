@@ -4,13 +4,5 @@ This page is an explanation of how full deployment works. It will have small sum
 <summary>Initial Setup</summary>
 <br>
 <details open>
-<summary>Initial Setup</summary>
-<br>
-Well, you asked for it!
-</details>
-<details open>
-<summary>Initial Setup</summary>
-<br>
-Well, you asked for it!
-</details>
+
 </details>
