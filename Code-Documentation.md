@@ -58,7 +58,6 @@ The default configuration is available on `/etc/nginx/sites-available/default`
 
 </details>
 
-
 <summary>Frontend App Setup</summary>
 <br>
 
@@ -68,7 +67,6 @@ specific to hosting the backend server, frontend server, and frontend app.
 The default configuration is available on `/etc/nginx/sites-available/default`
 
 </details>
-
 
 ---
 
