@@ -3,7 +3,8 @@ This page is an explanation of how full deployment works. It will have small sum
 <details close>
 <summary>Initial Setup</summary>
 <br>
-All of the files below will need be to be run once
+
+All of the files below will need be to be run once.
 
 ***swapfile.sh*** - This file allocates more RAM into the server. The system/server will shut down to make the OS recognize the new allocation.
 
