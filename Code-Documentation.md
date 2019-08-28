@@ -24,6 +24,14 @@ The default configuration is available on `/etc/nginx/sites-available/default`
 
 </details>
 
+
+
+
+
+---
+
+The scripts are not included in the main setup guide. They are used for niche cases
+
 <details close>
 <summary>Purge Methods</summary>
 <br>
