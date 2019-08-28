@@ -3,6 +3,7 @@ This page is an explanation of how full deployment works. It will have small sum
 <details close>
 <summary>Initial Setup</summary>
 <br>
+
 ***swapFile.sh*** - Allocates more RAM into the server. The server will shutdown so that the OS can register the change. Refer here for more information [Allocating More Swap File](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Allocating-a-Swap-File)
 
 ***installDependancies.sh*** - Install all the dependancies needed to run the applications (Node, NPM, PM2, NGINX). Calls on ufw.sh to configure the firewall
