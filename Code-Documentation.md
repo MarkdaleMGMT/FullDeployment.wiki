@@ -58,15 +58,6 @@ The default configuration is available on `/etc/nginx/sites-available/default`
 
 </details>
 
-<summary>Frontend App Setup</summary>
-<br>
-
-***setupNGINX.sh*** - Creates an NGINX configuration on `/etc/nginx/sites-available/main`
-specific to hosting the backend server, frontend server, and frontend app. 
-
-The default configuration is available on `/etc/nginx/sites-available/default`
-
-</details>
 
 ---
 
