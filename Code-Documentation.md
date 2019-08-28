@@ -23,3 +23,17 @@ specific to hosting the backend server, frontend server, and frontend app.
 The default configuration is available on `/etc/nginx/sites-available/default`
 
 </details>
+
+<details close>
+<summary>Purge Methods</summary>
+<br>
+
+***cleanSSH.sh*** - When a server is restarted, you won't be able to ssh to the same server without clearing the old ssh keys. Run this script with the ip-address you are connecting to clear it.
+
+***purgeMySQL.sh*** - When there is a problem with MySQL, run this program to delete MySQL from the system. Repeat the MySQL setup again.
+
+***purgeNGINX.sh*** - NGINX may break so use this to remove NGINX. This will clear the NGINX folder(s) so you will need to installDependancies.sh again.
+
+***purgePHPMyAdmin.sh*** - phpMyAdmin can break too so call this script to wipe out the installation of PHPMyAdmin. Repeat the phpmyadmin setup again
+ 
+</details>
