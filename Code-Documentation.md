@@ -39,8 +39,9 @@ The default configuration is available on `/etc/nginx/sites-available/default`
 <summary>Backend Server Setup</summary>
 <br>
 
-***setupNGINX.sh*** - Creates an NGINX configuration on `/etc/nginx/sites-available/main`
-specific to hosting the backend server, frontend server, and frontend app. 
+***setupBackendEcosystem.sh*** - 
+
+***setupBackendServer.sh*** - 
 
 The default configuration is available on `/etc/nginx/sites-available/default`
 
