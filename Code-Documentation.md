@@ -1,17 +1,18 @@
 This page is an explanation of how full deployment works. It will have small summaries of how each script/code connects with one another.
 
 <details close>
-<summary>Initial Setup</summary>
+<summary>NGINX Setup</summary>
 <br>
 
-All of the files below will need be to be run once.
+***setupNGINX.sh*** - Creates an NGINX configuration on `/etc/nginx/sites-available/main`
+specific to hosting the backend server, frontend server, and frontend app. 
 
-***swapfile.sh*** - This file allocates more RAM into the server. The system/server will shut down to make the OS recognize the new allocation.
+The default configuration is available on `/etc/nginx/sites-available/default`
 
-***installDependancies.sh*** - Will install dependancies to run the application (NPM, Node, PM2, NGINX etc). Calls ufw.sh to configure firewall
+</details>
 
-***ufw.sh*** - Configures and enables the firewall for specific ports
-
-***setupGit.sh*** - Sets up the git username and email.
+<details close>
+<summary>Initial Setup</summary>
+<br>
 
 </details>
