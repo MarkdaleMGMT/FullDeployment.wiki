@@ -28,6 +28,8 @@ The default configuration is available on `/etc/nginx/sites-available/default`
 <summary>Purge Methods</summary>
 <br>
 
+All these scripts are found in the purgeMethods folder in FullDeployment. You would run these if there is a specific problem with one of the components of the application. It will wipeout all instances of the software you're purging.
+
 ***cleanSSH.sh*** - When a server is restarted, you won't be able to ssh to the same server without clearing the old ssh keys. Run this script with the ip-address you are connecting to clear it.
 
 ***purgeMySQL.sh*** - When there is a problem with MySQL, run this program to delete MySQL from the system. Repeat the MySQL setup again.
