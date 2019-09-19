@@ -18,7 +18,7 @@ The table is in the order the credential asked from the script.
 3   |DB_DATABASE | Type **live**
 4   |GMAIL| The email used for sign up verification, etc
 5   |GMAIL_PASS| Password for email above
-6   |DOMAIN| The IP or Domain of the hosted app. Format it as 'https://domain.com' or 'http://<<IP address>>'
+6   |DOMAIN| The IP or Domain of the hosted app. Format it as 'https://domain.com' or 'http://IPaddress'
 
 </details>
 
