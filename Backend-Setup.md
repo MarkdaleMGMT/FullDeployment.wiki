@@ -21,6 +21,12 @@ The table is in the order the credential asked from the script.
 6    | RAKE_ACNT | Type **rake_user**
 7    | FX_ACNT | Type **fx_user**
 8    | WITHDRAWAL_FEES_ACNT | Type **withdrawal_user**
+9    | ADMIN_USER | Type **admin**
+10    | EMAIL_SENDER | This is the email from which users will receive notifications. Enter the email address in the following format **Sender Name <example@domain.com>**
+11   | DB_BACKUP_EMAIL | The email address which will receive db backups
+12   | GMAIL | The gmail address
+13   | GMAIL_PASS | Password for GMAIL
+
 
 The following BTC and Clam inputs, you can leave empty unless you know them
 </details>
