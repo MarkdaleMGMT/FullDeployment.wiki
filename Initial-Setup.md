@@ -34,7 +34,7 @@ sh cloneRepos.sh <transaction_methods_branch> <frontend_server_branch> <frontend
 
 Sample command:
 ```
-sh cloneRepos.sh feature-multiple-currency develop develop
+sh cloneRepos.sh develop develop develop
 ```
 
 #### 6. Let's install all the Node, PM2, NGINX dependencies to run the application. This script will also set up and enable the firewall 
