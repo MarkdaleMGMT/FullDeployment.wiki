@@ -1,7 +1,7 @@
 Setup for remote instance
 To be able to connect to a remote instance, you will need to install an SSH Client.
 
-**For Linux:**
+For Linux:
 Run in terminal:
 
 sudo apt-get update
