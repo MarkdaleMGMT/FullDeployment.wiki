@@ -10,6 +10,7 @@ then:
 sudo apt-get install -y putty
 
 **For Mac:**
+
 Go to command line and type:
 
 `ssh username@ip address`
