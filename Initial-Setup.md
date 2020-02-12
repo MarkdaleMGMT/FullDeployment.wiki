@@ -1,3 +1,5 @@
+**Before getting started, make sure you are connected to the server via an SSH client, check Setup for remote instance in [Dev Environment Setup](https://github.com/MarkdaleMGMT/frontend-app/wiki/Dev-Environment-Setup) for more information on connceting to SSH client.**
+
 The following scripts will set up your server to be ready for development and deployment:
 
 #### 1. First, let's clone the repository and cd into it
