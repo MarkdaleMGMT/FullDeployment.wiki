@@ -1,0 +1,49 @@
+This page assumes that you have done the previous steps of the Full Deployment guide, and intend to attach an SSL certificate and a domain name to the server. For this guide, we'll be trying to attach a domain that we have access to, **markdalefinancial.com** and the server that we are trying to configure, **165.227.35.11**
+
+## GoDaddy DNS Settings
+Before we try to set up the SSL and domain on our server, we need to make sure that some parameters are setup on GoDaddy. First let's go to the **My Products** page on our GoDaddy account, and find the domain we want to configure. Since in this guide, we are trying to use **markdalefinancial.com**, we head over to the corresponding row below. and click on **DNS**
+![My Product](https://i.imgur.com/UhsrjMp.png)
+In the DNS page, we only want to change one row from the Records list. Find the row with Type A and click the edit button on the right.
+![Row](https://i.imgur.com/UhsrjMp.png)
+Clicking the edit button will open a text form for you to fill in. Make sure `Host=@`, `TTL=Custom`, `Seconds=600`, and `Points To=` you server IP. For this example we set `Points To` to 165.227.35. Once you are done click save.
+![Form](https://i.imgur.com/UhsrjMp.png)
+
+## Server SSL Dependencies
+Once we have set everything up from GoDaddy, what's left is basically obtain an ssl on the server. So lets ssh into the server
+```
+ssh root@165.227.35.11
+```
+Since we assume that you have completed the previous steps of FullDeployment, you should have the FullDeployment repo on your server already. Lets go into it and ensure that you have the most recent branch of master:
+```
+cd FullDeployment
+git pull
+```
+We will be obtaining a free SSL certificate using Let's Encrypt Cerbot that does most of the automation for us. Run the following command.
+```
+sh ssl/installCertbot.sh
+```
+Next we need to change some firewall settings to allow for our SSL connections.
+```
+sh ssl/setupSSLFirewall.sh
+```
+## Server domain setup and obtaining ssl
+Once we have installed all the dependencies and configured the firewall from the previous step, what's left is to simple configure the SSL and domain settings in our NGINX file. We can do this by running the following command with the domain that we want to set up:
+```
+sh ssl/setupDomain.sh markdalefinancial.com
+```
+The last step is obtaining the SSL certificate. When you run the following command below for the very first time, certbot will ask you to enter an email address and accept the terms and conditions. Once that is done, make sure you type 2 when it asks you if you want to redirect.
+```
+sh ssl/obtainSSL markdalefinancial.com
+```
+If all goes well, certbot should congratulate you and your domain should be setup with the SSL. However, we are not done yet as we need to redeploy the frontend-app again. 
+
+## Redeploy the frontend-app
+We need to redeploy the frontend app again so that it uses https:// for API calls. Lets do this by running the following command. When it asks you to use default IP address, choose no then set the domain. Be sure to select `https://. It'll ask you to write the domain name again, but this domain name value is what would be seen as the browser window label.
+```
+sh setupFrontendApp frontend-app
+```
+```
+
+```
+
+Clear your caches, and you should be able to functionally use your new SSL certified website!
