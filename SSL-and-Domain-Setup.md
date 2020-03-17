@@ -8,6 +8,12 @@ In the DNS page, we only want to change one row from the Records list. Find the 
 Clicking the edit button will open a text form for you to fill in. Make sure `Host=@`, `TTL=Custom`, `Seconds=600`, and `Points To=` you server IP. For this example we set `Points To` to 165.227.35. Once you are done click save.
 ![Form](https://i.imgur.com/5BPW3sc.jpg)
 
+### When you can't change A
+There could be situations when you are unable to change A (i.e the edit button does not appear for the row), when this happens you need to scroll down past the Records table and access the `forwarding` option. Click edit and click the top right bin icon to delete the forwarding option. Once that is done, try editing the `A` record row again to the desired IP address.
+![Forwarding](https://i.imgur.com/CvcXzmZ.jpg)
+
+
+
 ## Server SSL Dependencies
 Once we have set everything up from GoDaddy, what's left is basically obtain an ssl on the server. So lets ssh into the server
 ```
