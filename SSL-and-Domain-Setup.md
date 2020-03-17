@@ -2,11 +2,11 @@ This page assumes that you have done the previous steps of the Full Deployment g
 
 ## GoDaddy DNS Settings
 Before we try to set up the SSL and domain on our server, we need to make sure that some parameters are setup on GoDaddy. First let's go to the **My Products** page on our GoDaddy account, and find the domain we want to configure. Since in this guide, we are trying to use **markdalefinancial.com**, we head over to the corresponding row below. and click on **DNS**
-![My Product](https://i.imgur.com/UhsrjMp.png)
+![My Product](https://i.imgur.com/lQplLNE.jpg)
 In the DNS page, we only want to change one row from the Records list. Find the row with Type A and click the edit button on the right.
-![Row](https://i.imgur.com/UhsrjMp.png)
+![Row](https://i.imgur.com/jjyi6qx.jpg)
 Clicking the edit button will open a text form for you to fill in. Make sure `Host=@`, `TTL=Custom`, `Seconds=600`, and `Points To=` you server IP. For this example we set `Points To` to 165.227.35. Once you are done click save.
-![Form](https://i.imgur.com/UhsrjMp.png)
+![Form](https://i.imgur.com/5BPW3sc.jpg)
 
 ## Server SSL Dependencies
 Once we have set everything up from GoDaddy, what's left is basically obtain an ssl on the server. So lets ssh into the server
@@ -35,6 +35,8 @@ The last step is obtaining the SSL certificate. When you run the following comma
 ```
 sh ssl/obtainSSL markdalefinancial.com
 ```
+![Form](https://i.imgur.com/Yja4Nai.jpg)
+
 
 If all goes well, certbot should congratulate you and your domain should be setup with the SSL. However, we are not done yet as we need to redeploy the frontend-app again. 
 
@@ -43,7 +45,7 @@ We need to redeploy the frontend app again so that it uses https:// for API call
 ```
 sh setupFrontendApp frontend-app
 ```
-![Form](https://i.imgur.com/UhsrjMp.png)
+![Form](https://i.imgur.com/8DUoSDW.jpg)
 
 Clear your caches, and you should be able to functionally use your new SSL certified website!
 
