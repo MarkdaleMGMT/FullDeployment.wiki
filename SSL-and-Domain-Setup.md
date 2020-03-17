@@ -9,7 +9,7 @@ Clicking the edit button will open a text form for you to fill in. Make sure `Ho
 ![Form](https://i.imgur.com/5BPW3sc.jpg)
 
 ### When you can't change A
-There could be situations when you are unable to change A (i.e the edit button does not appear for the row), when this happens you need to scroll down past the Records table and access the `forwarding` option. Click edit and click the top right bin icon to delete the forwarding option. Once that is done, try editing the `A` record row again to the desired IP address.
+There could be situations when you are unable to change A (i.e the edit button does not appear for the row), when this happens you need to scroll down past the Records table and access the `forwarding` option. Edit and then click the top right bin icon to delete the forwarding option. Once that is done, try editing the `A` record row again to the desired IP address.
 ![Forwarding](https://i.imgur.com/CvcXzmZ.jpg)
 
 
