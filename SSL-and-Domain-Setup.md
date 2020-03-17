@@ -35,6 +35,7 @@ The last step is obtaining the SSL certificate. When you run the following comma
 ```
 sh ssl/obtainSSL markdalefinancial.com
 ```
+
 If all goes well, certbot should congratulate you and your domain should be setup with the SSL. However, we are not done yet as we need to redeploy the frontend-app again. 
 
 ## Redeploy the frontend-app
@@ -42,8 +43,9 @@ We need to redeploy the frontend app again so that it uses https:// for API call
 ```
 sh setupFrontendApp frontend-app
 ```
-```
-
-```
+![Form](https://i.imgur.com/UhsrjMp.png)
 
 Clear your caches, and you should be able to functionally use your new SSL certified website!
+
+## Changing Domains
+If you already have a domain setup from the previous steps and want to setup a new domain, simply repeat ** Server domain setup and obtaining ssl** and ** Redeploy the frontend-app ** step with your new desired domain.
