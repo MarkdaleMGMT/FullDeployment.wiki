@@ -31,6 +31,10 @@ Once we have installed all the dependencies and configured the firewall from the
 ```
 sh ssl/setupDomain.sh markdalefinancial.com
 ```
+You should get the following output:
+![Form](https://i.imgur.com/6JajXZm.jpg)
+
+
 The last step is obtaining the SSL certificate. When you run the following command below for the very first time, certbot will ask you to enter an email address and accept the terms and conditions. Once that is done, make sure you type 2 when it asks you if you want to redirect.
 ```
 sh ssl/obtainSSL markdalefinancial.com
@@ -38,7 +42,9 @@ sh ssl/obtainSSL markdalefinancial.com
 ![Form](https://i.imgur.com/Yja4Nai.jpg)
 
 
-If all goes well, certbot should congratulate you and your domain should be setup with the SSL. However, we are not done yet as we need to redeploy the frontend-app again. 
+If all goes well, certbot should congratulate you and your domain should be setup with the SSL. 
+![Congrats](https://i.imgur.com/JtDvnDM.jpg)
+However, we are not done yet as we need to redeploy the frontend-app again. 
 
 ## Redeploy the frontend-app
 We need to redeploy the frontend app again so that it uses https:// for API calls. Lets do this by running the following command. When it asks you to use default IP address, choose no then set the domain. Be sure to select `https://. It'll ask you to write the domain name again, but this domain name value is what would be seen as the browser window label.
@@ -50,4 +56,10 @@ sh setupFrontendApp frontend-app
 Clear your caches, and you should be able to functionally use your new SSL certified website!
 
 ## Changing Domains
-If you already have a domain setup from the previous steps and want to setup a new domain, simply repeat ** Server domain setup and obtaining ssl** and ** Redeploy the frontend-app ** step with your new desired domain.
+If you already have a domain setup from the previous steps and want to setup a new domain, simply repeat **Server domain setup and obtaining ssl**and **Redeploy the frontend-app ** step with your new desired domain. The only difference is when you try to run, you will be prompted with a new option to reinstall or replace. Choose reinstall by typing 1 then enter. After that, the steps are the same
+```
+sh ssl/obtainSSL.sh [new domain]
+```
+
+![Restart](https://i.imgur.com/eDub6wO.jpg)
+
