@@ -56,7 +56,7 @@ sh setupFrontendApp frontend-app
 Clear your caches, and you should be able to functionally use your new SSL certified website!
 
 ## Changing Domains
-If you already have a domain setup from the previous steps and want to setup a new domain, simply repeat **Server domain setup and obtaining ssl**and **Redeploy the frontend-app ** step with your new desired domain. The only difference is when you try to run, you will be prompted with a new option to reinstall or replace. Choose reinstall by typing 1 then enter. After that, the steps are the same
+If you already have a domain setup from the previous steps and want to setup a new domain, simply repeat **Server domain setup and obtaining ssl** and **Redeploy the frontend-app** step with your new desired domain. The only difference is when you try to run, you will be prompted with a new option to reinstall or replace. Choose reinstall by typing 1 then enter. After that, the steps are the same
 ```
 sh ssl/obtainSSL.sh [new domain]
 ```
