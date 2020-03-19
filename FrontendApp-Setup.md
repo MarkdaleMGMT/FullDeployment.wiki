@@ -47,4 +47,4 @@ sh setupFrontendApp.sh frontend-app
 
 ---
 
-[Next Step:  7.Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/Unit-Tests)
+[Optional Next Step:  7.SSL Domain Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/SSL-and-Domain-Setup)
