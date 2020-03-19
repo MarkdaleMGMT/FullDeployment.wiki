@@ -8,8 +8,9 @@ Follow the steps below:
 4. [Backend Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/backend-setup)
 5. [FrontendServer Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendserver-setup)
 6. [FrontendApp Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendapp-setup)
-7. [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/unit-tests)
+7. [SSL Domain Stuff](https://github.com/MarkdaleMGMT/FullDeployment/wiki/SSL-and-Domain-Setup)
 
 ---
+* [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/unit-tests)
 * [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
 * [Cloning New Repo](https://github.com/MarkdaleMGMT/FullDeployment/wiki/cloning-new-repo)
