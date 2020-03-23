@@ -9,6 +9,9 @@ Clicking the Edit button will open a text form for you to fill in. Make sure `Ho
 ![Form](https://i.imgur.com/5BPW3sc.jpg)
 
 **Warning:** Even though the new A row makes look correct, it may take a while for the GoDaddy system to fully register it. As such, you may need to wait around 30 mins to an hour for things to register. We can still continue with the next steps.
+
+If the steps above worked, continue with Server SSL Dependencies, if not follow steps right below.
+
 #### When you can't change A
 There could be situations when you are unable to change A (i.e the edit button does not appear for the row), when this happens you need to scroll down past the Records table and access the `forwarding` option. Edit and then click the top right bin icon to delete the forwarding option. Once that is done, try editing the `A` record row again to the desired IP address.
 ![Forwarding](https://i.imgur.com/CvcXzmZ.jpg)
@@ -56,7 +59,7 @@ However, we are not done yet as we need to redeploy the frontend-app again.
 ## Redeploy the frontend-app
 We need to redeploy the frontend app again so that it uses https:// for API calls. Let's do this by running the following command. When it asks you to use the default IP address, choose no then set the domain. Be sure to select `https://. It'll ask you to write the domain name again, but this domain name value is what would be seen as the browser window label.
 ```
-sh setupFrontendApp frontend-app
+sh setupFrontendApp.sh frontend-app
 ```
 ![Form](https://i.imgur.com/8DUoSDW.jpg)
 
