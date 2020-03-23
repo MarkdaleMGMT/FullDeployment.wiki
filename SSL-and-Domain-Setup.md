@@ -56,14 +56,24 @@ If all goes well, certbot should congratulate you and your domain should be set 
 ![Congrats](https://i.imgur.com/JtDvnDM.jpg)
 However, we are not done yet as we need to redeploy the frontend-app again. 
 
-## Redeploy the frontend-app
+## Redeploy the frontend-app and frontend-server
 We need to redeploy the frontend app again so that it uses https:// for API calls. Let's do this by running the following command. When it asks you to use the default IP address, choose no then set the domain. Be sure to select `https://. It'll ask you to write the domain name again, but this domain name value is what would be seen as the browser window label.
 ```
 sh setupFrontendApp.sh frontend-app
 ```
 ![Form](https://i.imgur.com/8DUoSDW.jpg)
 
+The last step is to redeploy the frontend-server again. We do this because when a user sign's up on the site, we need to set the domain used to redirect users in their verification email. Simply run the command below, and refer to the screenshot for the credential information.
+
+```
+sh setupFrontendServer.sh frontend-server
+```
+![Form](https://i.imgur.com/z9326J1.jpg)
+
+
 Clear your caches, and you should be able to functionally use your new SSL certified website!
+
+##
 
 ## Changing Domains
 If you already have a domain setup from the previous steps and want to set up a new domain, simply repeat **Server domain setup and obtaining SSL** and **Redeploy the frontend-app** step with your new desired domain. The only difference is when you try to run, you will be prompted with a new option to reinstall or replace. Choose reinstall by typing 1 then enter. After that, the steps are the same
