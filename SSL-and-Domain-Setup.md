@@ -10,7 +10,7 @@ Clicking the Edit button will open a text form for you to fill in. Make sure `Ho
 
 **Warning:** Even though the new A row makes look correct, it may take a while for the GoDaddy system to fully register it. As such, you may need to wait around 30 mins to an hour for things to register. We can still continue with the next steps.
 
-If the steps above worked, continue with Server SSL Dependencies, if not follow steps right below.
+### If the steps above worked, continue with Server SSL Dependencies, if not follow steps right below:
 
 #### When you can't change A
 There could be situations when you are unable to change A (i.e the edit button does not appear for the row), when this happens you need to scroll down past the Records table and access the `forwarding` option. Edit and then click the top right bin icon to delete the forwarding option. Once that is done, try editing the `A` record row again to the desired IP address.
