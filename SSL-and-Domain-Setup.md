@@ -44,7 +44,7 @@ You should get the following output:
 
 The last step is obtaining the SSL certificate. When you run the following command below for the very first time, certbot will ask you to enter an email address and accept the terms and conditions. Once that is done, make sure you type 2 when it asks you if you want to redirect.
 ```
-sh ssl/obtainSSL markdalefinancial.com
+sh ssl/obtainSSL.sh markdalefinancial.com
 ```
 ![Form](https://i.imgur.com/Yja4Nai.jpg)
 
