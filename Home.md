@@ -10,7 +10,7 @@ Follow the steps below:
 6. [FrontendApp Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendapp-setup)
 7. [SSL Domain Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/SSL-and-Domain-Setup)
 
-[Updating Branches on a Server Walkthrough](https://github.com/MarkdaleMGMT/FullDeployment/wiki/Updating-Branches-on-a-Server-Walkthrough)
+* [Updating Branches on a Server Walkthrough](https://github.com/MarkdaleMGMT/FullDeployment/wiki/Updating-Branches-on-a-Server-Walkthrough)
 ---
 * [Unit Tests](https://github.com/MarkdaleMGMT/FullDeployment/wiki/unit-tests)
 * [Switching Branches](https://github.com/MarkdaleMGMT/FullDeployment/wiki/switching-branches)
