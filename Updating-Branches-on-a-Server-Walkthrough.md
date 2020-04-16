@@ -32,7 +32,7 @@ Want to pull the new changes
 
 `sh updateRepo.sh frontend-app`
 
-However, we run a different script to update the server. You may recognize this script when we first deployed the frontend-app. The script will prompt you with some familiar questions. If you don't have SSL or domain setup refer to [frontendApp setup page](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendapp-setup), but if you do have SSL or domain setup refer to the [redeploy FrontendApp section](https://github.com/MarkdaleMGMT/FullDeployment/wiki/SSL-and-Domain-Setup#redeploy-the-frontend-app-and-frontend-server) from the SSL page if you're confused on what to type
+However, we run a different script to update the server. You may recognize this script when we first deployed the frontend-app. The script will prompt you with some familiar questions. If you don't have SSL or domain setup refer to [frontendApp setup page](https://github.com/MarkdaleMGMT/FullDeployment/wiki/frontendapp-setup), but if you do have SSL or domain setup refer to the [redeploy FrontendApp section from the SSL page](https://github.com/MarkdaleMGMT/FullDeployment/wiki/SSL-and-Domain-Setup#redeploy-the-frontend-app-and-frontend-server)  if you're confused on what to type for the prompts
 
 `sh setupFrontendApp.sh frontend-app`
 
