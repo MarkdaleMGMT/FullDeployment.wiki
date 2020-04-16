@@ -1,5 +1,5 @@
-FullDeployment is meant to automate deploying a multi-server application using Linux, NGINX, MySQL, and PHP (LEMP) and Node.
- 
+FullDeployment is meant to automate deploying transaction-methods, frontend-server, and frontend-app found under the MarkdaleMGMT GitHub group on a Linux environment
+
 Follow the steps below:
 
 1. [Initial Setup](https://github.com/MarkdaleMGMT/FullDeployment/wiki/initial-setup)
