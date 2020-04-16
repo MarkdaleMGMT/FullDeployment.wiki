@@ -1,8 +1,8 @@
 ### Introduction
 
-The following guide assumes that you have already set up a server using the full deployment guide. The purpose of this guide is to give a walkthrough on how one would update the server such that the server is using the latest updates on the respective branches for transaction-methods, frontend-server, and frontend-app.
+The following guide assumes that you have already set up a server using the Full Deployment guide. The purpose of this guide is to give a walkthrough on how one would update the server such that the server is using the latest updates on the respective branches for transaction-methods, frontend-server, and frontend-app.
 
-We will be using a dummy server (i.e 165.227.35.11) that has already been set up with the full deployment guide. On this server; transaction-methods, frontend-server, and frontend-app are all on their respective develop branch. However, ever since we deployed it with the full deployment guide, the developed branches have changed and so we want our server to show those changes.
+We will be using a dummy server that has already been set up with the Full Deployment guide. On this server; transaction-methods, frontend-server, and frontend-app are all on their respective develop branch. However, ever since we deployed it with the full deployment guide, the `develop` branches have changed and so we want our server to show those changes.
 
 
 
